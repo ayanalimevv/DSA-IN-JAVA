@@ -2,14 +2,12 @@ package Searching_in_Array;
 
 public class Binary_Search {
     public static int binarySearch(int[] arr,int target){
-        int low=0, high = arr.length - 1;
+        int low = 0, high = arr.length - 1;
 
         while(low<=high){
-            int mid = low + (high-low)/2;
-
-            if(arr[mid]==target){
-                return mid;
-            }else if(arr[mid]>target){
+            int mid = low + (high-low) / 2;
+            if(arr[mid]==target) return mid;
+            else if(arr[mid]>target) {
                 high = mid - 1;
             }else{
                 low = mid + 1;
@@ -28,3 +26,4 @@ public class Binary_Search {
         System.out.println(binarySearch(arr,1));
     }
 }
+
